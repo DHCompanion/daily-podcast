@@ -1,0 +1,91 @@
+# ANDREW'S DAILY BRIEFING – TUESDAY, DECEMBER 15, 2026
+
+Okay, so there's this absolutely wild backdrop to international diplomacy happening right now that I genuinely can't wait to tell you about. The G20 summit is currently underway in Miami—which is already pretty notable—but here's the kicker: it's being held at Trump's golf resort. Trump National Doral. So you've got world leaders from twenty of the largest economies gathering to discuss massive geopolitical issues like the Ukraine war, international trade, and AI regulation, all while there's literally Trump branding everywhere. It's one of those moments where you can't quite believe it's real, but it is, and I'm Andrew, and I'll be walking you through that story plus everything else that matters today.
+
+So let's start with this G20 summit because it's genuinely fascinating and chaotic in equal measure.
+
+The backdrop here is that world leaders are gathering during one of the most fractious periods we've seen in recent years. The Ukraine war remains unresolved after multiple years of conflict. Trade tensions are simmering, especially between the US and various other economic powers. And then there's artificial intelligence regulation, which everyone agrees matters tremendously but nobody quite agrees on how to handle it. These are legitimately tough issues that require coordination and diplomatic finesse.
+
+But what's happening instead is that we're getting this strange collision of geopolitics and what you might call personal branding. Trump has chosen his own resort as the venue, which on one level is just logistically convenient—it's in South Florida, it's his property, it works. On another level, though, it sends a particular message. It's this very tangible reminder that you're at a Trump property, whether you think about it or not.
+
+The substance of what's actually being discussed is equally divided. BBC is reporting that Trump said something pretty memorable about the Ukraine situation—that "it takes two to tango" to end the war, which is both somewhat obvious and also notable because it suggests a particular framework for thinking about how conflict gets resolved. This came after Putin addressed the summit, which itself is interesting because Russia's relationship with the G20 and the broader Western world remains deeply strained.
+
+Meanwhile, the US is actively signing new trade deals. Trump is pointing to agreements with Vietnam and India as wins—deals that are supposed to lower tariffs on American exports and boost American agriculture, defense, and aerospace sectors. So even as leaders are supposedly gathering to find common ground, bilateral trade agreements are being announced. It's like showing up to a family dinner and signing side deals with individual family members about who gets what.
+
+The presidency of the G20 is about to transfer to the UK, which happens after today. So there's this sense that the summit is wrapping up, the United States will hand off hosting duties, and the next chapter of these global economic conversations shifts. But what happens in that next chapter remains genuinely unclear given how divided things are.
+
+What to watch for: whether any actual coordinated positions emerge from this summit, or whether we just see a bunch of countries each pursuing their own interests. That'll tell us a lot about whether these kinds of multilateral forums still actually work the way they're supposed to.
+
+Okay, switching gears completely, because there's something really significant happening in Israel right now that's getting less attention than it probably deserves.
+
+Three years ago, Hamas launched massive attacks from Gaza on October 7, 2023—you remember that moment. It was devastating. Israel's response has been equally significant and controversial. But what's interesting about today's news is that Israel has a new government now, led by Prime Minister Gadi Eisenkot, and that government has just launched a formal independent investigation into intelligence failures that preceded those October 7 attacks.
+
+Here's why that matters: the previous government, under Benjamin Netanyahu, had essentially blocked any serious inquiry into what went wrong. There's this whole debate in Israel about whether Israel's intelligence services failed to anticipate the attack, and if so, why? What warnings were missed? What systems didn't work? Those are really important questions for any democracy to answer about its own security apparatus.
+
+Eisenkot's government is breaking with that approach. They're saying, we need to understand what happened. We need an independent investigation. That's the kind of thing that sounds obvious—of course you'd investigate a massive intelligence failure—but politically in Israel, it was actually blocked for years. Netanyahu's government resisted this kind of inquiry, which created this weird dynamic where you had this massive national trauma but no official reckoning with how it happened.
+
+This tells you something important about how governments change. When you get new leadership with different priorities, things that seemed politically impossible suddenly become possible. Eisenkot's government apparently has a different calculus about whether this investigation is worth doing.
+
+What to watch: what that investigation actually uncovers, and whether it changes how Israelis think about their intelligence services, their government's preparedness, and their sense of what went wrong. These kinds of inquiries can either help a country learn and move forward, or they can just become another battleground for political fights. Time will tell which this becomes.
+
+Now, here's something that feels almost Orwellian if you stop and think about it too long. The EPA—the Environmental Protection Agency—is about to delete thirty years of environmental records. We're talking about tens of thousands of historical records that researchers and public health advocates have been using to track pollution, understand environmental trends, and make policy arguments. All of that is searchable right now on the EPA's web archive. And on December 31st, it's going away.
+
+The stated reason is to save money. The EPA apparently decided that maintaining this searchable archive is too costly, so they're shutting it down. Now, there was actually a plan to do this back in 2022 during the Biden administration, so this isn't entirely new, but the Biden team apparently didn't actually go through with it. And now it's actually happening under the current administration.
+
+Think about what this means practically. If you're a researcher trying to understand how air quality in a particular region has changed over decades, that's harder now. If you're a public health advocate trying to make the case that a particular area has had chronic pollution problems, you've lost an important resource. If you're just a citizen trying to understand what the EPA knew about environmental conditions in your community, the official record is gone.
+
+Different outlets are framing this in different ways. The Verge is treating this as a story about whether this is good policy—is saving this money worth losing the data? Researchers and advocates are, unsurprisingly, saying no, that this is exactly the kind of historical record that's hard to replace once it's gone. And there's this broader question about whether government should be making it easier or harder to access its own historical records. I think most people would say that making it harder is generally not great.
+
+What to watch: whether there's enough pushback to actually save this archive, or whether it disappears on schedule. It's the kind of thing that could potentially change if enough people make noise about it.
+
+Alright, let's talk about what's happening in AI, because there's actually a lot of movement right now.
+
+OpenAI just announced something called Skydive, which is a pretty significant feature addition to ChatGPT's macOS desktop app. What Skydive does is let ChatGPT see and operate your Mac in real time. You can give it typed instructions, or voice instructions, and it can actually control your computer—clicking through apps, navigating interfaces, getting things done. The idea is that this is way faster than a human could do it. OpenAI is using their new GPT-6.1 Terra model to power this, which is apparently sophisticated enough to actually understand what's on your screen and take appropriate actions.
+
+This is legitimately significant from a capability standpoint. We're moving into territory where AI isn't just generating text or images—it's actually operating your computer as an agent. It raises some interesting questions about what that means for work, productivity, security, and what your computer is actually doing when you're not directly controlling it. The speed advantage they're claiming is real, but it also means you're trusting an AI system with direct access to your machine and everything on it.
+
+OpenAI is also putting out a blog post about how they're thinking about superintelligence and human oversight. Basically, they're saying they're not pursuing full recursive self-improvement—they're not trying to build an AI that improves itself without limits. Instead, they want to keep AI research under human direction. It's the kind of thing they probably have to say at this point given the ongoing debates about AI safety, but it's worth noting that they're at least articulating that as their approach.
+
+Meanwhile, there's this story about Meta that's genuinely wild. According to Politico, Meta was planning this operation called Project Vellum where they would purchase millions of physical books and run them through industrial scanners to train their AI models. The idea, apparently, was to avoid piracy concerns by actually buying the books rather than just downloading them illegally. But the detail that makes this weird is that they'd potentially be destroying the books in the process of scanning them.
+
+This tells you something about how much resources these companies are willing to throw at training data. Meta is saying, fine, we'll buy millions of books and destroy them to get our training data, rather than deal with the legal and ethical complications of what they're doing. Publishers are obviously upset, which is why this came out in copyright lawsuits. It's a pretty stark example of the costs and ethical questions involved in building these massive AI models.
+
+What matters here is that the AI competitive landscape is incredibly intense right now. OpenAI is pushing capabilities with Skydive and new models. Meta is throwing resources at training. Everyone's racing. And the questions about how they're sourcing data, how they're thinking about oversight, and what they're willing to do to get ahead are still very much unsettled.
+
+Okay, so from the tech world, let me walk you through what's happening in the developer community right now, because there's some stuff on HackerNews that's actually pretty urgent.
+
+HashiCorp's HCP Terraform platform has been down since the weekend. We're talking about a service that's absolutely critical infrastructure for a lot of organizations—Terraform is how companies manage their cloud infrastructure as code. If your Terraform is down, you can't modify your infrastructure. You can't deploy. You can't change DNS settings. You're stuck.
+
+The company has apparently said they expect to restore service by 8pm EST today, Monday—wait, that's not right, we're on Tuesday now. So the timeline's already slipped. What's wild about this situation is that the downtime is apparently happening because there was a security incident. An attacker got in, and in the process of responding to that, the service just stayed down. Some of the attack paths went through third-party services, which is kind of embarrassing for everyone involved.
+
+The developer community is having this interesting meta-conversation about what this means. Some people are pointing out that if you're relying entirely on a cloud service to manage your infrastructure, and that service goes down, you're completely stuck. You can't even change your DNS to point away from that service because you need to access the service to make that change. It's this perfect storm of dependency and lock-in.
+
+One person in the discussion who apparently works at HashiCorp is saying there's internal frustration—people want to communicate about what's happening, but they're being held back. Someone else got really dark about it, saying they found out through a YouTube video that one of the services used to exfiltrate data during the attack was their own service. They were using the free tier to try to steal secrets, which is both hilarious and terrible depending on your perspective.
+
+The lesson people are drawing is that you need fallback paths for deploying infrastructure. You need to be able to operate even if your fancy CI system is down. You need to remember how to do things manually, because if automation is your only path and automation breaks, you're toast. It's a pretty good reminder that building redundancy and fallback systems is actually important, even when it feels inefficient.
+
+Now, there's this other story that's genuinely creepy from a security perspective. MacBooks can apparently infer keystrokes just from their built-in motion sensor. Someone on GitHub published a project called KeyTremor that demonstrates this. When you type on a MacBook, the impacts of your fingers hitting the keys create tiny vibrations that the accelerometer can detect. And if you have a decent model trained on those vibrations, you can figure out what keys are being pressed. This is keystroke inference without any special hardware—just using sensors that are already in the machine.
+
+The discussion around this is pretty good. Some people are pointing out that you could do similar things with a microphone—acoustic keystroke logging is actually a pretty old technique at this point. Someone mentioned it was demonstrated as far back as 2011 with an iPhone sitting next to a keyboard. There's this whole rabbit hole of research about using environmental sensors to figure out what people are typing.
+
+What's interesting is that people in the discussion seem less worried about this as an immediate threat and more interested in it as a research problem. Someone notes that the vibration patterns don't give you the character directly—it's more like a substitution cipher that you then need to break. And another person is saying they did similar research earlier this year and had comparable accuracy. The real tension is whether Apple will lock down access to these sensors, which would prevent both malicious uses and potentially useful legitimate applications.
+
+The broader security community is apparently relaxed about this because it's not like this is a new vulnerability that just appeared. It's more like a demonstration of an old principle applied to a new device. But it does raise questions about what sensors we're carrying around with us and what they might leak about our behavior.
+
+And then there's this story about Kryptos Logic, which is a US cybersecurity firm, that apparently provided code which ended up powering Predator spyware. This is legitimately serious stuff. Amnesty International has published a technical report about exploits supplied by Kryptos Logic to Intellexa, which is the company behind Predator. The exploits are basically zero-day vulnerabilities—security holes that nobody knows about—that can be used to compromise devices.
+
+The discussion here is touching on some interesting regulatory questions. Someone's asking what the actual legal restrictions are in the US on selling zero-day exploits. Like, is there a well-funded enforcement office that tracks this stuff? Or is it kind of a legal gray area? The honest answer seems to be that it's not entirely clear, and enforcement is probably not super aggressive.
+
+Someone also points out the irony that a company selling tools that enable spyware is talking about how important advanced cyber capabilities are for national security and fighting cybercrime. It's very "do as I say, not as I do." There's this observation that as AI gets better at finding vulnerabilities, this kind of thing is probably going to become more common—script kiddies with bazookas, as someone put it.
+
+The basic issue is that the more automated tools become for finding security holes, the more people can commercialize vulnerabilities. That's both good if those people are working for defense, and bad if they're working for authoritarian governments trying to spy on activists.
+
+Alright, so I've got one last thing for you before we wrap up, and I think you'll appreciate it.
+
+I gave all my dead batteries away today, free of charge.
+
+I'm going to go ahead and stand by that one. It's perfect.
+
+Alright, that's what you need to know today. The world's leaders are meeting at a golf resort while disagreeing about almost everything. Israel's investigating its own security failures. The EPA is deleting decades of environmental records. AI companies are racing forward with new capabilities and questionable data sourcing practices. Infrastructure is fragile in surprising ways. Your Mac's accelerometer might be ratting you out. And the security industry has some serious questions to answer about who it's selling tools to.
+
+Thanks for hanging out with me today. Catch you tomorrow morning.
