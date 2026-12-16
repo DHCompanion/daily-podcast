@@ -7,7 +7,15 @@
   <language>en-us</language>
   <itunes:author>Me</itunes:author>
   <itunes:explicit>false</itunes:explicit>
-                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                  <item>
+    <title>Daily Briefing — Wednesday, December 16, 2026</title>
+    <description>Top stories, AI news, HackerNews deep dives, and a dad joke for Wednesday, December 16, 2026.</description>
+    <pubDate>Wed, 16 Dec 2026 04:23:34 -0000</pubDate>
+    <guid>https://DHCompanion.github.io/daily-podcast/episodes/2026-12-16.mp3</guid>
+    <enclosure url="https://DHCompanion.github.io/daily-podcast/episodes/2026-12-16.mp3" length="4018752" type="audio/mpeg"/>
+    <itunes:duration>00:11:09</itunes:duration>
+  </item>
+  <item>
     <title>Daily Briefing — Tuesday, December 15, 2026</title>
     <description>Top stories, AI news, HackerNews deep dives, and a dad joke for Tuesday, December 15, 2026.</description>
     <pubDate>Tue, 15 Dec 2026 06:42:01 -0000</pubDate>
